@@ -31,11 +31,11 @@ func run(input io.Reader, output io.Writer) error {
 	if err != nil {
 		return err
 	}
-	grades, err := data.LoadGrades()
+	attendance, err := data.LoadAttendance()
 	if err != nil {
 		return err
 	}
-	attendance, err := data.LoadAttendance()
+	grades, err := data.LoadGrades()
 	if err != nil {
 		return err
 	}
